@@ -13,8 +13,8 @@ function Ending() {
           </p>
 
           <p className="text-sm sm:text-base text-gray-500 max-w-2xl">
-            ThinkShift is an experiment in mindset design — blending systems thinking,
-            first principles, and real-world constraints into one place.
+            ThinkShift is an experiment in mindset design blending systems thinking,
+            first principles, and real world constraints into one place.
           </p>
              <div className="flex flex-col sm:flex-row items-center gap-6">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden border border-gray-300 shadow-sm">
@@ -30,8 +30,6 @@ function Ending() {
                 </h3>
 
                 <p className="mt-2 text-sm sm:text-base text-gray-600 leading-relaxed">
-                  I build systems that challenge default thinking — focusing on how
-                  problems are framed, not just how they are solved.
                 </p>
               </div>
             </div>

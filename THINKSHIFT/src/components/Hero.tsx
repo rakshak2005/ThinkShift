@@ -39,7 +39,7 @@ function Hero() {
       .getElementById("lens-cards")
       ?.scrollIntoView({ behavior: "smooth" });
   }}>
-            Explore Mindsets →
+            USE THINKSHIFT →
           </button>
 
           <button className="bg-white text-black font-bold rounded-lg
@@ -53,7 +53,7 @@ function Hero() {
       .getElementById("social-media")
       ?.scrollIntoView({ behavior: "smooth" });
   }}>
-            Post Your Thinking
+            WHY THINKSHIFT?
           </button>
         </div>
       </div>

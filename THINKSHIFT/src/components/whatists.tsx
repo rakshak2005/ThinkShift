@@ -1,3 +1,4 @@
+
 import { Heart, Globe, Trophy, RefreshCcw } from "lucide-react"
 
 export default function WhatIsTS() {
@@ -11,7 +12,7 @@ export default function WhatIsTS() {
           </h2>
 
           <p className="mt-5 text-slate-600 text-base sm:text-lg leading-relaxed">
-            ThinkShift lets you post real problems of city issues or personal challenges and see how they would be solved using a developed-countries mindset or a winner/billionaire mindset. You can explore what others asked, compare solutions, and learn how better thinking leads to better outcomes.
+            ThinkShift lets you post real problems of city issues or personal challenges and see how they would be solved using a developed countries mindset or a winner/billionaire mindset. You can explore what others asked, compare solutions, and learn how better thinking leads to better outcomes.
           </p>
         </div>
 
