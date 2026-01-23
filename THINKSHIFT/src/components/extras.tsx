@@ -12,7 +12,7 @@ import {
 
 export function ThinkShiftExtras() {
   return (
-    <section className="mt-16 p-20 space-y-20">
+    <section className="mt-16 p-10 space-y-20">
 
       
       <div className="rounded-3xl bg-slate-50 p-8">
