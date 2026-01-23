@@ -14,9 +14,9 @@ function Home() {
     <>
       <Hero />
       <WhatIsTs />
-      <Header title="SELECT THE FEATURES ACCORDING TO THE MINDSET'S SOLUTION" />
+      <Header title="SELECT THE FEATURES " />
       <Cards />
-      <Header title="SEE WHAT OTHERS HAVE ASKED (SOCIAL MEDIA)" />
+      <Header title="SEE WHAT OTHERS HAVE ASKED)" />
       <SocialMedia />
       <Header title="LIVE THINKSTREAM" />
       <Header title="HOW WORLD IS THINKING RIGHT NOW" />
