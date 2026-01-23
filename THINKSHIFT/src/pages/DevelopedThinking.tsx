@@ -24,7 +24,7 @@ export default function DevelopedThinking() {
     setAnswers(null)
 
     try {
-      const res = await fetch("http://localhost:5000/developed-thinking-ai", {
+      const res = await fetch("https://thinkshift-backend.onrender.com/developed-thinking-ai", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ problem })
